@@ -13,4 +13,4 @@ Well at least there's own art that took a while to draw.
 
 <img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/5ef4e840-a354-4172-b36a-0330dcb6a36d" />
 
-View the website at https://christmas-note.netlify.app.
+View the website at https://christmasnote.netlify.app.
