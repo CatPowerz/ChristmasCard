@@ -96,6 +96,7 @@ onSnapshot(q, (snap) => {
 
   snap.forEach((item) => {
     const data = item.data();
+    if (!data.message) return;
     const stampFile = ["1.png", "2.png", "3.png"].includes(data.stamp) ? data.stamp : "1.png";
 
     const card = document.createElement("div");
